@@ -26,7 +26,6 @@ public class registration {
 	 private String password;
 	 private Boolean gender;
 	 @Min(10)
-	 @Max(12)
 	 private Long mobilenumber;
 	 @Email
 	 private String email;
