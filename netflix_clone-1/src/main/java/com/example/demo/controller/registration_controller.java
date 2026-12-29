@@ -9,6 +9,7 @@ import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
@@ -82,8 +83,9 @@ public class registration_controller {
 		return service.getAllData();
 	}
 	
-	public String updatebyid(@PathVariable Integer id) {
-		return null;
+	@PutMapping("/updateregisteredid/{id}")
+	public String updatebyid(@PathVariable Integer id, @RequestBody registration r) {
+		return service.updatebyid(id, r);
 	}
 	public String updatebyemail(@PathVariable String email) {
 		return null;
@@ -94,4 +96,6 @@ public class registration_controller {
 	public String updatebyusername(@PathVariable String username) {
 		return null;
 	}
+	
+	
 }

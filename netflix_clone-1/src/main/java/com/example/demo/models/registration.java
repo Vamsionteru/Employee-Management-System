@@ -68,8 +68,8 @@ public class registration {
 	 public Long getMobile_number() {
 		 return mobilenumber;
 	 }
-	 public void setMobile_number(Long mobile_number) {
-		 this.mobilenumber = mobile_number;
+	 public void setMobile_number(Long mobilenumber) {
+		 this.mobilenumber = mobilenumber;
 	 }
 	 public String getEmail() {
 		 return email;
@@ -83,7 +83,7 @@ public class registration {
 	 }
 	 public registration(Integer id, @Size(min = 4, max = 15) String first_name,
 			@Size(min = 4, max = 35) String last_name, @Size(min = 8, max = 15) String username,
-			@Size(min = 8, max = 15) String password, Boolean gender, @Min(10) @Max(12) Long mobile_number,
+			@Size(min = 8, max = 15) String password, Boolean gender, @Min(10) @Max(12) Long mobilenumber,
 			@Email String email) {
 		super();
 		this.id = id;
@@ -92,7 +92,7 @@ public class registration {
 		this.username = username;
 		this.password = password;
 		this.gender = gender;
-		this.mobilenumber = mobile_number;
+		this.mobilenumber = mobilenumber;
 		this.email = email;
 	 }
 }

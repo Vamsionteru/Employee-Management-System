@@ -24,10 +24,10 @@ public interface registration_service {
 	public List<registration> getAllData();
 	
 	// updation methods
-	public String updatebyid(Integer id);
-	public String updatebyemail(String email);
-	public String updatebymobilenumber(Long mobilenumber);
-	public String updatebyusername(String username);
+	public String updatebyid(Integer id, registration r);
+	public String updatebyemail(String email, registration r);
+	public String updatebymobilenumber(Long mobilenumber, registration r);
+	public String updatebyusername(String username, registration r);
 	
 	//
 }
