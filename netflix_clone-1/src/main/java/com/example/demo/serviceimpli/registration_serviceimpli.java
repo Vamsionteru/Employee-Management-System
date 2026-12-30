@@ -1,6 +1,5 @@
 package com.example.demo.serviceimpli;
 
-
 import java.util.List;
 import java.util.Optional;
 
@@ -36,28 +35,28 @@ public class registration_serviceimpli implements registration_service {
 	@Override
 	public String deletebyid(Integer id) {
 		repo.deleteById(id);
-		return "id " + id + "details Successfully Deleted";
+		return "id " + id + " details Successfully Deleted";
 	}
 
 	@Transactional
 	@Override
 	public String deletebyemail(String email) {
 		repo.deleteByEmail(email);
-		return "Email " + email + "details Successfully Deleted";
+		return "Email " + email + " details Successfully Deleted";
 	}
 
 	@Transactional
 	@Override
 	public String deletebymobilenumber(Long mobilenumber) {
 		repo.deleteByMobilenumber(mobilenumber);
-		return "Mobile_Number " + mobilenumber + "details Successfully Deleted";
+		return "Mobile_Number " + mobilenumber + " details Successfully Deleted";
 	}
 
 	@Transactional
 	@Override
 	public String deletebyusername(String username) {
 		repo.deleteByUsername(username);
-		return "Username " + username + "details Successfully Deleted";
+		return "Username " + username + " details Successfully Deleted";
 	}
 
 	@Override
@@ -99,13 +98,13 @@ public class registration_serviceimpli implements registration_service {
 			existingdata.setPassword(r.getPassword());
 			repo.save(existingdata);
 		}
-		else {
+		else { 
 			//return id + "data not found";
 			System.out.println("Data Not Found");
 		}
 		return "Successfully Updated";
 	}
-
+	
 	@Override
 	public String updatebyemail(String email, registration r) {
 		// TODO Auto-generated method stub

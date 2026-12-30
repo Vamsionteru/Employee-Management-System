@@ -21,7 +21,7 @@ import com.example.demo.service.registration_service;
 @RestController
 @CrossOrigin("http://localhost:4200")
 @RequestMapping("/api/v1")
-public class registration_controller {
+public class registration_controller {	
 	final registration_service service;
 
 	registration_controller(registration_service service) {
@@ -87,15 +87,20 @@ public class registration_controller {
 	public String updatebyid(@PathVariable Integer id, @RequestBody registration r) {
 		return service.updatebyid(id, r);
 	}
-	public String updatebyemail(@PathVariable String email) {
-		return null;
-	}
-	public String updatebymobile_number(@PathVariable Long mobilenumber) {
-		return null;
-	}
-	public String updatebyusername(@PathVariable String username) {
-		return null;
+	
+	@PutMapping("/updateregisteredemail/{email}")
+	public String updatebyemail(@PathVariable String email, @RequestBody registration r) {
+		return service.updatebyemail(email, r);
 	}
 	
+	@PutMapping("/updateregisteredmobilenumber/{mobilenumber}")
+	public String updatebymobilenumber(@PathVariable Long mobilenumber, @RequestBody registration r) {
+		return service.updatebymobilenumber(mobilenumber, r);
+	}
+	
+	@PutMapping("/updateregisteredusername/{username}")
+	public String updatebyusername(@PathVariable String username, @RequestBody registration r) {
+		return service.updatebyusername(username, r);
+	}
 	
 }
